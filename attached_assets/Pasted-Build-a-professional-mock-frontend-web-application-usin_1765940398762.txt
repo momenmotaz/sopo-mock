@@ -1,0 +1,66 @@
+Build a professional mock frontend web application using React (with Vite or Create React App).
+The project represents a dashboard for a product called "Sopo" (short for Solid Point),
+a no-code API Gateway and centralized control point for APIs.
+
+Requirements:
+- Use React functional components.
+- Clean modern UI suitable for enterprise software.
+- Light blue / cyan theme.
+- Responsive layout.
+- No backend connection (frontend mock only).
+- Use mock/static data.
+
+Pages / Sections:
+1. Landing Page
+   - Header with placeholder logo box (text: "SOPO LOGO").
+   - Product name: "Sopo"
+   - Tagline: "The Solid Point in Your API System"
+   - Short description explaining that Sopo is a centralized, no-code API Gateway.
+
+2. Features Section (cards layout)
+   - Feature 1: Centralized API Management
+   - Feature 2: No-Code Endpoint Creation
+   - Feature 3: Dynamic Routing & Deployment
+   - Feature 4: Control Plane / Data Plane Separation
+   - Feature 5: Monitoring & Logging
+   - Feature 6: Security & Reliability
+
+3. Architecture Overview Section
+   - Simple visual layout (cards or columns):
+     - Control Plane
+       - Configuration Management
+       - API Definitions
+       - Authentication Policies
+     - Data Plane
+       - Request Routing
+       - Runtime Execution
+       - High Performance Processing
+
+4. Dashboard Mock Page
+   - Sidebar navigation:
+     - Overview
+     - APIs
+     - Endpoints
+     - Traffic
+     - Logs
+     - Settings
+   - Main content area with mock statistics cards:
+     - Total APIs
+     - Active Endpoints
+     - Requests per Minute
+     - System Status
+
+5. Footer
+   - Text: "Sopo API Gateway – Graduation Project"
+   - Faculty of Computers and Information
+
+Design & UI:
+- Use simple CSS or CSS modules (no heavy UI libraries).
+- Use placeholders instead of real charts or data.
+- Add comments explaining each section.
+- Keep code clean and readable.
+
+Output:
+- Provide full project structure.
+- Include App.jsx, main.jsx, components folder, and basic styling.
+- Ready to run on Replit without extra configuration.
